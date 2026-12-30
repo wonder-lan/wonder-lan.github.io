@@ -1,0 +1,1 @@
+import{M as e,d as s,e as t}from"./chunks/framework.DFPFEDxB.js";const m=JSON.parse('{"title":"个人随笔","description":"","frontmatter":{"title":"个人随笔","section":"essays"},"headers":[],"relativePath":"essays/index.md","filePath":"essays/index.md"}'),a={name:"essays/index.md"};function n(r,o,i,c,d,p){return s(),t("div")}const f=e(a,[["render",n]]);export{m as __pageData,f as default};
