@@ -1,0 +1,1 @@
+import{N as e,d as t,e as a}from"./chunks/framework.Cf-VF9_H.js";const _=JSON.parse('{"title":"首页","description":"","frontmatter":{"title":"首页","home":true},"headers":[],"relativePath":"index.md","filePath":"index.md"}'),n={name:"index.md"};function r(o,s,d,i,c,p){return t(),a("div")}const f=e(n,[["render",r]]);export{_ as __pageData,f as default};
